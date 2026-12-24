@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 891129f634436de44966552123d5c008, type: 3}
+  m_Name: NewAirplaneData
+  m_EditorClassIdentifier: Assembly-CSharp::AirplaneDataSO
+  acceleration: 18
+  dragOnGround: 3
+  maxSpeed: 40
+  takeoffSpeed: 15
+  pitchSpeed: 100
+  liftPower: 1.05
